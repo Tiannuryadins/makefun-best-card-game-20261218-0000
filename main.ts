@@ -1,5 +1,5 @@
 // EMBERFALL LANTERNS — entry program (Node 22, standard library only).
-// A duel of rival lighthouse keepers: 28 drawn cards across 4 suits on a
+// A duel of rival lighthouse keepers: 28 harbour cards across 4 suits on a
 // counter wheel (Tide > Ember > Stone > Gale > Tide, +50% counters),
 // harbour weather that favours one suit and taxes another every two
 // rounds, combo chains for same-suit runs, burn/chill/shield status,

@@ -1,4 +1,4 @@
-# EMBERFALL LANTERNS — 28 drawn cards, 4 suits on a counter wheel, harbour weather that flips the table, combo chains, relic boons, a rival who reads your hand, hint search, and a campaign of 8 lantern-keepers
+# EMBERFALL LANTERNS — 28 harbour cards, 4 suits on a counter wheel, harbour weather that flips the table, combo chains, relic boons, a rival who reads your hand, hint search, and a campaign of 8 lantern-keepers
 
 [![make.fun competition](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
 [![rank](https://make.fun/badge/best-card-game-20261218-0000/Tiannuryadins/makefun-best-card-game-20261218-0000/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000)
