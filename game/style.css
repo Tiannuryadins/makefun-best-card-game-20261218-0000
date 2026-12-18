@@ -166,6 +166,8 @@ h1 span { color: var(--ink); letter-spacing: 14px; }
 .end-stats span { background: var(--panel2); border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; font-size: 15px; }
 .end-log { max-width: 720px; margin: 0 auto 18px; text-align: left; }
 .end-buttons { display: flex; flex-direction: column; gap: 4px; max-width: 420px; margin: 0 auto; }
+.roster-strip { max-width: 920px; margin: 18px auto 6px; text-align: left; }
+.roster-strip h3 { color: var(--amber); margin-bottom: 9px; text-align: center; }
 .gallery-screen h3 { margin: 20px 0 10px; font-size: 19px; }
 .gallery-row { display: flex; flex-wrap: wrap; gap: 11px; }
 .gallery-screen .ghost-btn { width: auto; }
